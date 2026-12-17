@@ -1,7 +1,7 @@
 // Pebble Planner's offline support. It keeps the app itself (the page, its icons and
 // fonts) so it opens without a connection. It never stores your data: requests to
 // Supabase pass straight through, and the planner keeps its own offline copy.
-const VERSION = 'c4d5410e75d7';
+const VERSION = '49616caecc4e';
 const SHELL = `pebble-shell-${VERSION}`;
 const FONTS = 'pebble-fonts-1';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
